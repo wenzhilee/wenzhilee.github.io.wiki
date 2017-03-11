@@ -29,7 +29,7 @@
 ```
 如果我们把它画成树形结构，如图所示：
 
-![目录树](http://imglf0.nosdn.127.net/img/U1hJTFBDakFzRmtCei9rcGlHQ2RKUmxmeFFLZWVpQy9oZUhKSlFJRlB6M2wrSC9IMEtScmZRPT0.png?imageView&thumbnail=500x0&quality=96&stripmeta=0&type=jpg)
+![目录树](wenzhilee.github.io/目录树.png)
 
 为了更好的处理这个树，我们将上述目录树转化为二叉树。
 
