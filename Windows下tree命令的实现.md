@@ -43,7 +43,7 @@
 
 例如：对于根节点 `./`， 将 `bin/`，`main.c`， `obj/` 用线连起来，之后删除`./`和`main.c`， `obj/`之间的连线，对于其它子节点使用同样的方法可得如图所示的二叉树：
 
-![转化为二叉树的目录树](http://imglf2.nosdn.127.net/img/U1hJTFBDakFzRmtCei9rcGlHQ2RKUy9UdVhoVU1tQUttcVdFbU5hb3pucE51Ukt1Q3dUTEVBPT0.png?imageView&thumbnail=500x0&quality=96&stripmeta=0&type=jpg)
+![转化为二叉树的目录树](https://github.com/wenzhilee/wenzhilee.github.io/blob/master/%E4%BA%8C%E5%8F%89%E6%A0%91.png?raw=true)
 
 **在这里，我们把文件夹和文件（也就是不是文件夹的文件）都看作是文件，我们的左子树是当前文件（如果是文件夹）下的子文件，右子树是当前文件的兄弟节点。**
 
